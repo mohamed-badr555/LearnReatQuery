@@ -11,3 +11,29 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+*, *::before, *::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+.contatiner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  padding: 2em;
+}
+.todo{
+border: 2px solid rgba(15, 12, 12, 0.041);
+padding: 1.5em;
+border-radius: 0.8em;
+width: calc(100% - 4em) /3;
+}
+.Done{
+  border-color:green ;
+}
+.pagination{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2em;
+}
